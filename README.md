@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**tusharrhub/Tusharrhub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Tusharr, a Software Developer and Web Designer based in Pune.
 
-Here are some ideas to get you started:
+I’m currently working on: AI Resume Analyzer & Salon Booking Web App  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m currently learning: Full Stack Development, Generative AI, and Backend Systems  
+
+I’m looking to collaborate on: Open Source Web & AI Projects  
+
+I’m looking for help with: Advanced AI integrations & system design  
+
+Ask me about:  Python, Web Development, HTML, CSS, Backend Systems, API Design and Project Building  
+
+
