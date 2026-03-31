@@ -2,7 +2,7 @@
 
 I'm Tusharr, a Software Developer and Web Designer based in Pune.
 
-I’m currently working on: AI Resume Analyzer & Salon Booking Web App  
+I’m currently working on: Real-Time Stock Price Predictor and Smart Calendar App
 
 I’m currently learning: Full Stack Development, Generative AI, and Backend Systems  
 
